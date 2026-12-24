@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Excel Matcher Pro</string>
+    <string name="app_subtitle">Precision .xlsx &amp; .csv Comparison</string>
+
+    <!-- File Picker -->
+    <string name="section_import_files">Import Spreadsheets</string>
+    <string name="file1_title">File 1 · Master / Reference</string>
+    <string name="file2_title">File 2 · Scan / Target</string>
+    <string name="select_file1_button">Select File 1 (Master / Reference)</string>
+    <string name="select_file2_button">Select File 2 (Scan / Target)</string>
+    <string name="replace_file">Replace</string>
+    <string name="swap_files">Swap files</string>
+    <string name="clear_all">Clear session</string>
+    <string name="no_file_selected">Tap to choose .xlsx or .csv</string>
+    <string name="rows_count_format">%1$d rows</string>
+    <string name="sheet_info_format">%1$s · %2$d rows</string>
+    <string name="import_progress_parsing">Reading spreadsheet…</string>
+
+    <!-- Actions -->
+    <string name="run_match_button">Compare Spreadsheets</string>
+    <string name="re_run_match_button">Re-run Match</string>
+    <string name="export_report_button">Export Matched Report (.xlsx)</string>
+    <string name="save_to_downloads">Save to Downloads</string>
+    <string name="save_as_button">Choose Folder…</string>
+    <string name="match_settings">Match Settings</string>
+    <string name="exporting_report">Building multi-sheet .xlsx…</string>
+
+    <!-- Summary & Statuses -->
+    <string name="stat_total">Total</string>
+    <string name="stat_matched">Matched</string>
+    <string name="stat_mismatched">Mismatch</string>
+    <string name="stat_missing">Missing</string>
+    <string name="stat_extra">Extra</string>
+    <string name="status_matched">MATCHED</string>
+    <string name="status_mismatch">MISMATCH</string>
+    <string name="status_missing">MISSING IN F2</string>
+    <string name="status_extra">EXTRA IN F2</string>
+    <string name="status_all">All</string>
+
+    <!-- Search & View -->
+    <string name="search_placeholder">Search CODE, LOT, BLOCKNAME, PALLET NO…</string>
+    <string name="view_cards">Cards</string>
+    <string name="view_table">Table</string>
+    <string name="clear_search">Clear search</string>
+    <string name="results_showing_format">Showing %1$d of %2$d rows</string>
+    <string name="no_results_title">No matching records</string>
+    <string name="no_results_subtitle">Try clearing your search query or selecting a different status filter.</string>
+    <string name="empty_state_title">Compare two Excel sheets in seconds</string>
+    <string name="empty_state_subtitle">Select your Master (.xlsx/.csv) and Scan (.xlsx/.csv) files to detect exact matches, cell mismatches, missing records, and extra rows.</string>
+    <string name="schema_preview_label">Expected 12-Column Schema</string>
+    <string name="schema_primary_key_badge">KEY</string>
+    <string name="differences_label">Differences</string>
+    <string name="compare_progress_title">Matching rows…</string>
+    <string name="compare_progress_subtitle">Normalizing values and checking selected columns</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_sheet_title">Matching Rules</string>
+    <string name="setting_match_all">Match All Columns</string>
+    <string name="setting_match_all_desc">Compare every column beside CODE</string>
+    <string name="setting_select_specific">Select Specific Columns to Match</string>
+    <string name="setting_case_insensitive">Case-Insensitive Comparison</string>
+    <string name="setting_case_insensitive_desc">Treat \"op18\" and \"OP18\" as equal</string>
+    <string name="setting_trim_spaces">Collapse Extra Spaces</string>
+    <string name="setting_trim_spaces_desc">Trim edges and collapse repeated spaces</string>
+    <string name="setting_normalize_numbers">Smart Number Formatting</string>
+    <string name="setting_normalize_numbers_desc">Treat 150.0 as 150 and 0.090 as 0.09</string>
+    <string name="setting_select_all">All</string>
+    <string name="setting_select_none">Clear</string>
+    <string name="settings_apply_button">Apply &amp; Re-match</string>
+    <string name="active_columns_format">%1$d of %2$d columns active</string>
+
+    <!-- Export & Errors -->
+    <string name="export_dialog_title">Export Report (.xlsx)</string>
+    <string name="export_dialog_subtitle">Creates a styled 5-sheet Excel workbook: Summary, Matched, Mismatched, Missing_in_File2, and Extra_in_File2.</string>
+    <string name="export_success_format">Saved %1$s</string>
+    <string name="error_dismiss">Dismiss</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open match settings</string>
+    <string name="cd_toggle_view">Switch between table and card view</string>
+    <string name="cd_empty_illustration">Two spreadsheets being matched side by side</string>
+    <string name="cd_export">Export matched report</string>
+</resources>

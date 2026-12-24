@@ -1,0 +1,6 @@
+{
+  "name": "Excel Matcher Pro",
+  "description": "Import two .xlsx or .csv files, compare every row and column against the 12-column schema, highlight mismatches and missing records, and export a styled multi-sheet Excel report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
